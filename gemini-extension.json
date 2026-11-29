@@ -1,0 +1,13 @@
+{
+  "name": "serverprism",
+  "version": "1.2.0",
+  "description": "Find, price, try and order Minecraft, modpack and game servers at ServerPrism (you confirm and pay in your browser), then manage them: status, power, console, backups and support tickets.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "serverprism": {
+      "httpUrl": "https://serverprism.com/api/mcp",
+      "oauth": { "enabled": true },
+      "timeout": 30000
+    }
+  }
+}
