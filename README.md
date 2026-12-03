@@ -5,7 +5,7 @@ Order and manage Minecraft, modpack and other game servers at [ServerPrism](http
 ## Install
 
 ```
-gemini extensions install https://github.com/OWNER/REPO
+gemini extensions install https://github.com/ServerPrism/gemini-extension
 ```
 
 Then start Gemini CLI and run `/mcp auth serverprism` (or call any ServerPrism tool) to sign in to ServerPrism in your browser. New customers can create an account in the same window.
