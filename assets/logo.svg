@@ -1,0 +1,24 @@
+<svg width="512" height="512" viewBox="-4 -4 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="spCore" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fcd34d" stop-opacity=".62"/>
+      <stop offset=".45" stop-color="#efc020" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#e7b008" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spRay" x1="37" y1="12.2" x2="23" y2="18.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M20 2L37 11V29L20 38L3 29V11Z" fill="#e7b008" fill-opacity=".07"/>
+  <path d="M20 2L37 11L20 20Z" fill="#e7b008" fill-opacity=".55"/>
+  <path d="M37 11V29L20 20Z" fill="#e7b008" fill-opacity=".4"/>
+  <path d="M37 29L20 38V20Z" fill="#e7b008" fill-opacity=".26"/>
+  <path d="M20 38L3 29L20 20Z" fill="#e7b008" fill-opacity=".14"/>
+  <path d="M3 29V11L20 20Z" fill="#e7b008" fill-opacity=".2"/>
+  <path d="M3 11L20 2L20 20Z" fill="#e7b008" fill-opacity=".35"/>
+  <path d="M20 2L37 11V29L20 38L3 29V11Z" fill="url(#spCore)"/>
+  <path d="M20 20L20 2M20 20L37 11M20 20L37 29M20 20L20 38M20 20L3 29M20 20L3 11" stroke="#e7b008" stroke-opacity=".28" stroke-width=".4"/>
+  <path d="M20 20L37 11L37 13.8Z" fill="url(#spRay)"/>
+  <path d="M20 2L37 11V29L20 38L3 29V11Z" stroke="#e7b008" stroke-opacity=".5" stroke-width="1" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "serverprism": {
+      "url": "https://serverprism.com/api/mcp",
+      "oauth": {}
+    }
+  }
+}
